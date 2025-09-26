@@ -94,10 +94,10 @@
     "courseAlignment": {
         "description": "The syllabi of this lab aligns to the following universities in India.",
         "universities": [
-            "IIT Kanpur - CS 628: [Computer Systems Security](https://www.cse.iitk.ac.in/pages/CS628.html)",
-            "SRM Institute of Science and Technology - 21CSE471T: [Fundamentals of Cyber Security](https://webstor.srmist.edu.in/web_assets/downloads/2023/computing-programmes-syllabus-2021.pdf)",
-            "Anna University - CCS340: [Cyber Security](https://cac.annauniv.edu/aidetails/afug_2021_fu/Revised/IandC/B.E.Cse%20(Cyber%20Security).pdf)",
-            "Sharada University - CCP301: [Ethical Hacking Lab](https://www.sharda.ac.in/attachments/course_programme_curricula/SET0101_B-Tech_CSE_2023_27.pdf)"
+            "IIT Kanpur - CS 628: Computer Systems Security https://www.cse.iitk.ac.in/pages/CS628.html",
+            "SRM Institute of Science and Technology - 21CSE471T: Fundamentals of Cyber Security https://webstor.srmist.edu.in/web_assets/downloads/2023/computing-programmes-syllabus-2021.pdf",
+            "Anna University - CCS340: Cyber Security https://cac.annauniv.edu/aidetails/afug_2021_fu/Revised/IandC/B.E.Cse%20(Cyber%20Security.pdf",
+            "Sharada University - CCP301: Ethical Hacking Lab https://www.sharda.ac.in/attachments/course_programme_curricula/SET0101_B-Tech_CSE_2023_27.pdf"
         ]
     }
 }
