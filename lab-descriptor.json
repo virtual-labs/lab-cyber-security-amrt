@@ -15,7 +15,7 @@
             "name": "Data Transformation in the MD5 Hashing Algorithm",
             "short-name": "md5-data-transformation",
             "repo": "https://github.com/virtual-labs/exp-md5-au",
-            "tag": "v1.0.0",
+            "tag": "v1.1.0",
             "deploy": true
         },
         {
